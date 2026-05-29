@@ -1,0 +1,40 @@
+{
+  "openai": {
+    "api_key": "YOUR_OPENAI_API_KEY",
+    "base_url": "https://api.openai.com/v1",
+    "model": "gpt-4o",
+    "vision_model": "gpt-4o"
+  },
+  "wechat": {
+    "target_contact": "YOUR_WECHAT_NAME_OR_GROUP",
+    "admin_wxid": "YOUR_WXID",
+    "mode": "wcferry"
+  },
+  "emulator": {
+    "adb_host": "127.0.0.1",
+    "adb_port": 7555,
+    "device_serial": "127.0.0.1:7555",
+    "emulator_type": "mumu",
+    "appium_server": "http://127.0.0.1:4723"
+  },
+  "xhs": {
+    "package_name": "com.xingin.xhs",
+    "app_activity": ".activity.SplashActivity"
+  },
+  "scheduler": {
+    "nurture_enabled": true,
+    "nurture_sessions_per_day": [2, 5],
+    "nurture_session_duration_min": [10, 45],
+    "nurture_session_interval_min": [60, 300],
+    "auto_reply_interval_min": 30,
+    "data_collection_cron": "0 9 * * *"
+  },
+  "paths": {
+    "data_dir": "data",
+    "posts_dir": "data/posts",
+    "analytics_dir": "data/analytics",
+    "db_path": "db/auto_keep.db",
+    "temp_dir": "temp",
+    "log_dir": "logs"
+  }
+}
